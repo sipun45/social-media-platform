@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: '/api', // Proxied to backend via vite.config.js
+  baseURL: 'https://social-media-platform-yd36.onrender.com/api',
 });
 
 // Add a request interceptor for JWT token injection
