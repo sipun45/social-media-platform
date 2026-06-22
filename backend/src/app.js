@@ -34,6 +34,9 @@ app.use((req, res, next) => {
   });
 });
 
+app.get("/", (req,res)=>{
+  res.send("Welcome to the Social Media API");
+})
 // Centralized Error Handler
 app.use(errorHandler);
 
